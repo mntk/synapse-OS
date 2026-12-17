@@ -1,0 +1,58 @@
+name: Docs & Diagram Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-docs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify diagram generator runs cleanly
+        run: python3 scripts/render_diagrams.py
+
+      - name: Validate SVG XML structure
+        run: |
+          python3 -c "
+          import pathlib, xml.etree.ElementTree as ET
+          svgs = sorted(pathlib.Path('assets').rglob('*.svg'))
+          assert svgs, 'No SVG assets found'
+          for svg in svgs:
+              ET.parse(svg)
+          print(f'Validated {len(svgs)} SVG files.')
+          "
+
+      - name: Validate internal Markdown links
+        run: |
+          python3 -c "
+          import pathlib, re
+          root = pathlib.Path('.').resolve()
+          md_files = [root / p for p in ['README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'SECURITY.md'] if (root / p).exists()]
+          md_files += sorted((root / 'docs').rglob('*.md'))
+          link_re = re.compile(r'!?\[[^\]]*\]\(([^)]+)\)')
+          broken = []
+          for md in md_files:
+              text = md.read_text(encoding='utf-8')
+              text = re.sub(r'\`\`\`[\s\S]*?\`\`\`', '', text)
+              for m in link_re.finditer(text):
+                  raw = m.group(1).strip().split()[0]
+                  if raw.startswith(('http://', 'https://', 'mailto:', '#')):
+                      continue
+                  rel = raw.split('#', 1)[0]
+                  if not rel:
+                      continue
+                  target = (md.parent / rel).resolve()
+                  if not target.exists():
+                      broken.append(f'{md.relative_to(root)} -> {raw}')
+          if broken:
+              raise SystemExit('Broken links:\n' + '\n'.join(broken))
+          print(f'Validated links across {len(md_files)} Markdown files.')
+          "
