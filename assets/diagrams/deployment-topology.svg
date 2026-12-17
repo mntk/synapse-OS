@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img"><title>Deployment topology</title><desc>Three initial operating modes. Same core contract, different compute and data boundaries.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#64748b" stroke-opacity=".10"/></pattern><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#111E33"/></linearGradient>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#38BDF8"/></marker>
+<marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A5B4FC"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#34D399"/></marker>
+<marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#F472B6"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/></marker>
+<marker id="arrow-dim" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#8193AB"/></marker>
+</defs>
+<rect width="1200" height="760" rx="16" fill="url(#bg)"/><rect width="1200" height="760" rx="16" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="758" rx="15" fill="none" stroke="#334155"/>
+<text x="42" y="43" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#38BDF8">SYNAPSE OS</text>
+<text x="42" y="82" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="32" font-weight="740" fill="#F1F5F9">Deployment topology</text>
+<text x="42" y="108" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#B1C0D4">Three initial operating modes. Same core contract, different compute and data boundaries.</text>
+<path d="M42 125L1158 125" fill="none" stroke="#334155" stroke-width="1"/>
+<path d="M42 715L1158 715" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="42" y="741" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">PROPOSED ARCHITECTURE · DESIGN PHASE</text>
+<text x="1158" y="741" text-anchor="end" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">RUST-FIRST / V0.3</text>
+<rect x="42" y="149" width="364" height="474" rx="16" fill="#101929" stroke="#34D399" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="56" y="162" width="111.0" height="27" rx="6" fill="#192638" stroke="#34D399" stroke-width="1"/>
+<text x="67" y="181" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#34D399">LOCAL-ONLY</text>
+<text x="60" y="208" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Offline-capable owner device</text>
+<rect x="60" y="232" width="328" height="84" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="60" y="232" width="5" height="84" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="78" y="264" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Desktop / CLI</text>
+<text x="78" y="290" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Paired local connector</text>
+<polyline points="224,316 224,335" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<rect x="60" y="335" width="328" height="84" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="60" y="335" width="5" height="84" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="78" y="367" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Synapse core</text>
+<text x="78" y="393" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">SQLite + local artifacts</text>
+<polyline points="224,419 224,438" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<rect x="60" y="438" width="328" height="84" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="60" y="438" width="5" height="84" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="78" y="470" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Local model</text>
+<text x="78" y="496" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Mock / approved local inference</text>
+<text x="60" y="571" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F1F5F9">No external upload or inference</text>
+<text x="60" y="594" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#B1C0D4">Owner manages device and backups</text>
+<rect x="418" y="149" width="364" height="474" rx="16" fill="#101929" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="432" y="162" width="136.8" height="27" rx="6" fill="#192638" stroke="#38BDF8" stroke-width="1"/>
+<text x="443" y="181" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">PRIVATE CLOUD</text>
+<text x="436" y="208" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Owner-controlled VPS</text>
+<rect x="436" y="232" width="328" height="84" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="436" y="232" width="5" height="84" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="454" y="264" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Desktop / mobile</text>
+<text x="454" y="290" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Authenticated private API</text>
+<polyline points="600,316 600,335" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="436" y="335" width="328" height="84" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="436" y="335" width="5" height="84" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="454" y="367" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Synapse core + worker</text>
+<text x="454" y="393" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">PostgreSQL + private artifacts</text>
+<polyline points="600,419 600,438" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="436" y="438" width="328" height="84" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="436" y="438" width="5" height="84" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="454" y="470" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Private inference</text>
+<text x="454" y="496" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Owner-approved model host</text>
+<text x="436" y="571" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F1F5F9">Remote job may outlive laptop</text>
+<text x="436" y="594" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#B1C0D4">Owner pays VPS / compute</text>
+<rect x="794" y="149" width="364" height="474" rx="16" fill="#101929" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="808" y="162" width="76.6" height="27" rx="6" fill="#192638" stroke="#A5B4FC" stroke-width="1"/>
+<text x="819" y="181" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#A5B4FC">HYBRID</text>
+<text x="812" y="208" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Local control + approved remote work</text>
+<rect x="812" y="232" width="328" height="84" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="812" y="232" width="5" height="84" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="830" y="264" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Local context</text>
+<text x="830" y="290" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Private retained data</text>
+<polyline points="976,316 976,335" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<rect x="812" y="335" width="328" height="84" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="812" y="335" width="5" height="84" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="830" y="367" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Private server + worker</text>
+<text x="830" y="393" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Approved snapshot / queue</text>
+<polyline points="976,419 976,438" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<rect x="812" y="438" width="328" height="84" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="812" y="438" width="5" height="84" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="830" y="470" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Allowed provider</text>
+<text x="830" y="496" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Explicit local or external route</text>
+<text x="812" y="571" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F1F5F9">Only approved context leaves device</text>
+<text x="812" y="594" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#B1C0D4">BYOK for optional external API</text>
+<rect x="42" y="641" width="1116" height="65" rx="10" fill="#132333" stroke="#FBBF24" stroke-width="1.3"/>
+<text x="60" y="670" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#FBBF24">Managed hosting is a future option, not an MVP commitment</text>
+<text x="60" y="693" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#F1F5F9">Same explicit grants and owner-visible billing; multi-tenant isolation and independent review required.</text>
+</svg>

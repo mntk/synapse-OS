@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img"><title>Engineering blueprint</title><desc>Rust-first control plane · local SQLite first · optional private cloud workers · external providers only by grant.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#64748b" stroke-opacity=".10"/></pattern><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#111E33"/></linearGradient>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#38BDF8"/></marker>
+<marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A5B4FC"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#34D399"/></marker>
+<marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#F472B6"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/></marker>
+<marker id="arrow-dim" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#8193AB"/></marker>
+</defs>
+<rect width="1600" height="1180" rx="16" fill="url(#bg)"/><rect width="1600" height="1180" rx="16" fill="url(#grid)"/><rect x="1" y="1" width="1598" height="1178" rx="15" fill="none" stroke="#334155"/>
+<text x="42" y="43" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#38BDF8">SYNAPSE OS</text>
+<text x="42" y="82" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="32" font-weight="740" fill="#F1F5F9">Engineering blueprint</text>
+<text x="42" y="108" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#B1C0D4">Rust-first control plane · local SQLite first · optional private cloud workers · external providers only by grant.</text>
+<path d="M42 125L1558 125" fill="none" stroke="#334155" stroke-width="1"/>
+<path d="M42 1135L1558 1135" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="42" y="1161" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">PROPOSED ARCHITECTURE · DESIGN PHASE</text>
+<text x="1558" y="1161" text-anchor="end" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">RUST-FIRST / V0.3</text>
+<rect x="42" y="145" width="298" height="875" rx="16" fill="#101929" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="56" y="158" width="154.0" height="27" rx="6" fill="#192638" stroke="#38BDF8" stroke-width="1"/>
+<text x="67" y="177" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">OWNER / DEVICES</text>
+<rect x="362" y="145" width="835" height="455" rx="16" fill="#101929" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="376" y="158" width="205.6" height="27" rx="6" fill="#192638" stroke="#A5B4FC" stroke-width="1"/>
+<text x="387" y="177" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#A5B4FC">CONTROL PLANE / STATE</text>
+<rect x="362" y="623" width="835" height="397" rx="16" fill="#101929" stroke="#34D399" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="376" y="636" width="188.4" height="27" rx="6" fill="#192638" stroke="#34D399" stroke-width="1"/>
+<text x="387" y="655" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#34D399">EXECUTION / GATEWAY</text>
+<rect x="1219" y="145" width="339" height="875" rx="16" fill="#101929" stroke="#F472B6" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="1233" y="158" width="171.2" height="27" rx="6" fill="#192638" stroke="#F472B6" stroke-width="1"/>
+<text x="1244" y="177" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#F472B6">REVIEW / DELIVERY</text>
+<rect x="58" y="198" width="266" height="149" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="58" y="198" width="5" height="149" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="76" y="230" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Owner interfaces</text>
+<text x="76" y="253" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#38BDF8">Tauri · React · Clap</text>
+<text x="76" y="277" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Desktop / web / mobile</text>
+<text x="76" y="301" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">CLI / TUI / IDE</text>
+<text x="76" y="325" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Shared task &amp; review API</text>
+<rect x="58" y="376" width="266" height="177" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="58" y="376" width="5" height="177" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="76" y="408" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Paired connector</text>
+<text x="76" y="431" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#38BDF8">Rust daemon · Notify</text>
+<text x="76" y="455" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Explicit roots &amp; pairing</text>
+<text x="76" y="479" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Stage manifest + hash</text>
+<text x="76" y="503" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Deny unapproved upload</text>
+<text x="76" y="527" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Original files untouched</text>
+<rect x="58" y="584" width="266" height="191" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="58" y="584" width="5" height="191" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="76" y="616" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Privacy policy</text>
+<text x="76" y="639" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F472B6">Scope before all I/O</text>
+<text x="76" y="663" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Local-only: no upload</text>
+<text x="76" y="687" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Private server or hybrid</text>
+<text x="76" y="711" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">External context preview</text>
+<text x="76" y="735" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Revocable device grants</text>
+<rect x="58" y="806" width="266" height="177" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="58" y="806" width="5" height="177" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="76" y="838" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">User owns decisions</text>
+<text x="76" y="861" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F472B6">Human decision boundary</text>
+<text x="76" y="885" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Accept / reject outcome</text>
+<text x="76" y="909" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Pause / cancel / revoke</text>
+<text x="76" y="933" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Review cost &amp; context</text>
+<text x="76" y="957" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Export approved records</text>
+<polyline points="324,262 351,262 351,257 378,257" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<polyline points="324,467 349,467 349,289 378,289" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="378" y="198" width="394" height="154" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="378" y="198" width="5" height="154" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="396" y="230" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Authenticated control API</text>
+<text x="396" y="253" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#A5B4FC">Rust · Tokio · Axum/Tower</text>
+<text x="396" y="277" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Preflight digest · immutable task spec</text>
+<text x="396" y="301" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">JSON REST · event cursor / SSE</text>
+<text x="396" y="325" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Object-level access checks</text>
+<rect x="787" y="198" width="394" height="154" rx="10" fill="#151E2E" stroke="#FBBF24" stroke-width="1.3"/>
+<rect x="787" y="198" width="5" height="154" rx="2" fill="#FBBF24" stroke="#FBBF24" stroke-width="0"/>
+<text x="805" y="230" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Policy &amp; budget service</text>
+<text x="805" y="253" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#FBBF24">Deterministic policy outside the model</text>
+<text x="805" y="277" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Scope + model route + limits</text>
+<text x="805" y="301" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Reserve before paid calls</text>
+<text x="805" y="325" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Cancel / reconcile unknown charges</text>
+<polyline points="772,265 787,265" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+<polyline points="575,352 575,375 505,375 505,392" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<polyline points="575,375 780,375 780,392" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<polyline points="575,375 1053,375 1053,392" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<rect x="378" y="392" width="253" height="176" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="378" y="392" width="5" height="176" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="396" y="424" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="650" fill="#F1F5F9">Authoritative state</text>
+<text x="396" y="447" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#A5B4FC">SQLx · migrations</text>
+<text x="396" y="471" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">SQLite local first</text>
+<text x="396" y="494" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">PostgreSQL remote</text>
+<text x="396" y="517" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Task / memory / audit</text>
+<text x="396" y="540" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Transactions + ACLs</text>
+<rect x="652" y="392" width="253" height="176" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="652" y="392" width="5" height="176" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="670" y="424" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="650" fill="#F1F5F9">Artifact store</text>
+<text x="670" y="447" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#38BDF8">Opaque references</text>
+<text x="670" y="471" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Private snapshots</text>
+<text x="670" y="494" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Content hashes</text>
+<text x="670" y="517" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Versioned deliverables</text>
+<text x="670" y="540" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Retention / export</text>
+<rect x="926" y="392" width="255" height="176" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="926" y="392" width="5" height="176" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="944" y="424" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="650" fill="#F1F5F9">Durable jobs</text>
+<text x="944" y="447" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#A5B4FC">Database-backed queue</text>
+<text x="944" y="471" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Transactional outbox</text>
+<text x="944" y="494" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Lease + fencing token</text>
+<text x="944" y="517" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Dedupe / retry limits</text>
+<text x="944" y="540" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No double delivery</text>
+<polyline points="1053,568 1053,610 700,610 700,675" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<rect x="378" y="675" width="394" height="139" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="378" y="675" width="5" height="139" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="396" y="707" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="650" fill="#F1F5F9">Trusted supervisor</text>
+<text x="396" y="730" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#34D399">Rust state machine</text>
+<text x="396" y="754" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Validate lease, scope, caps &amp; snapshot</text>
+<text x="396" y="777" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Evidence / checkpoints → API</text>
+<text x="396" y="800" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Revoke side effects on pause/cancel</text>
+<rect x="787" y="675" width="394" height="139" rx="10" fill="#151E2E" stroke="#FBBF24" stroke-width="1.3"/>
+<rect x="787" y="675" width="5" height="139" rx="2" fill="#FBBF24" stroke="#FBBF24" stroke-width="0"/>
+<text x="805" y="707" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="650" fill="#F1F5F9">Trusted tool / model gateway</text>
+<text x="805" y="730" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#FBBF24">Typed ports · MCP · model adapters</text>
+<text x="805" y="754" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Scoped calls · approved destinations</text>
+<text x="805" y="777" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Provider key stays outside sandbox</text>
+<text x="805" y="800" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Audit actual route and context manifest</text>
+<polyline points="772,748 787,748" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+<polyline points="575,814 575,839" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<polyline points="984,814 984,824" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="378" y="839" width="394" height="149" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="378" y="839" width="5" height="149" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="396" y="871" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="650" fill="#F1F5F9">Isolated task sandbox</text>
+<text x="396" y="897" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Disposable workspace, non-privileged</text>
+<text x="396" y="920" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Allowed tools &amp; resource boundaries</text>
+<text x="396" y="943" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No host socket or owner credentials</text>
+<text x="396" y="966" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Test / produce candidate artifact</text>
+<rect x="787" y="839" width="190" height="149" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="787" y="839" width="5" height="149" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="805" y="871" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="650" fill="#F1F5F9">Local / private</text>
+<text x="805" y="897" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Mock · Ollama</text>
+<text x="805" y="920" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Local-only route</text>
+<text x="805" y="943" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No external API</text>
+<rect x="991" y="839" width="190" height="149" rx="10" fill="#151E2E" stroke="#FBBF24" stroke-width="1.3"/>
+<rect x="991" y="839" width="5" height="149" rx="2" fill="#FBBF24" stroke="#FBBF24" stroke-width="0"/>
+<text x="1009" y="871" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="650" fill="#F1F5F9">External API</text>
+<text x="1009" y="897" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">BYOK, opt-in</text>
+<text x="1009" y="920" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Approved data only</text>
+<text x="1009" y="943" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Budget + policy</text>
+<polyline points="984,824 882,824 882,839" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<polyline points="984,824 1086,824 1086,839" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+<rect x="1235" y="198" width="307" height="179" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="1235" y="198" width="5" height="179" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="1253" y="230" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Task state machine</text>
+<text x="1253" y="253" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F472B6">Server-validated transitions</text>
+<text x="1253" y="277" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Draft → preflight → queued</text>
+<text x="1253" y="300" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Running → verifying</text>
+<text x="1253" y="323" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Awaiting review → complete</text>
+<text x="1253" y="346" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Pause / block / fail / cancel</text>
+<rect x="1235" y="408" width="307" height="193" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="1235" y="408" width="5" height="193" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="1253" y="440" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Verification record</text>
+<text x="1253" y="463" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#34D399">Observable evidence</text>
+<text x="1253" y="487" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Acceptance evidence</text>
+<text x="1253" y="510" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Commands &amp; exit status</text>
+<text x="1253" y="533" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Candidate artifact hash</text>
+<text x="1253" y="556" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Provider usage and limits</text>
+<text x="1253" y="579" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No fabricated metrics</text>
+<rect x="1235" y="632" width="307" height="175" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="1235" y="632" width="5" height="175" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="1253" y="664" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Human approval</text>
+<text x="1253" y="687" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#F472B6">No agent self-approval</text>
+<text x="1253" y="711" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Exact artifact + base version</text>
+<text x="1253" y="734" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Approved action + destination</text>
+<text x="1253" y="757" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Owner / expiry / policy digest</text>
+<text x="1253" y="780" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Changed result → reapprove</text>
+<rect x="1235" y="838" width="307" height="145" rx="10" fill="#151E2E" stroke="#FBBF24" stroke-width="1.3"/>
+<rect x="1235" y="838" width="5" height="145" rx="2" fill="#FBBF24" stroke="#FBBF24" stroke-width="0"/>
+<text x="1253" y="870" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Authorized delivery</text>
+<text x="1253" y="893" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="14" font-weight="550" fill="#FBBF24">No automatic merge</text>
+<text x="1253" y="917" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Patch / report / artifact</text>
+<text x="1253" y="940" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Explicit integration action</text>
+<text x="1253" y="963" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Audit accepted outcome</text>
+<polyline points="1181,275 1208,275 1208,286 1235,286" fill="none" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-pink)"/>
+<polyline points="1388,377 1388,408" fill="none" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-pink)"/>
+<polyline points="1388,601 1388,632" fill="none" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-pink)"/>
+<polyline points="1388,807 1388,838" fill="none" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-pink)"/>
+<rect x="42" y="1043" width="1516" height="70" rx="10" fill="#132333" stroke="#F472B6" stroke-width="1.3"/>
+<text x="60" y="1072" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#F472B6">Invariant: one shared task / workspace policy</text>
+<text x="60" y="1095" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#F1F5F9">Knowledge, automations, agent runs and integrations use the same permission, budget, state and review boundaries.</text>
+</svg>

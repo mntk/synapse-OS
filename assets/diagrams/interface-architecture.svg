@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="716" viewBox="0 0 1200 716" role="img"><title>Unified interface architecture</title><desc>Choose the surface appropriate to the task. All clients share contracts, permissions and events.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#64748b" stroke-opacity=".10"/></pattern><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#111E33"/></linearGradient>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#38BDF8"/></marker>
+<marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A5B4FC"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#34D399"/></marker>
+<marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#F472B6"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/></marker>
+<marker id="arrow-dim" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#8193AB"/></marker>
+</defs>
+<rect width="1200" height="716" rx="16" fill="url(#bg)"/><rect width="1200" height="716" rx="16" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="714" rx="15" fill="none" stroke="#334155"/>
+<text x="42" y="43" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#38BDF8">SYNAPSE OS</text>
+<text x="42" y="82" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="32" font-weight="740" fill="#F1F5F9">Unified interface architecture</text>
+<text x="42" y="108" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#B1C0D4">Choose the surface appropriate to the task. All clients share contracts, permissions and events.</text>
+<path d="M42 125L1158 125" fill="none" stroke="#334155" stroke-width="1"/>
+<path d="M42 671L1158 671" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="42" y="697" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">PROPOSED ARCHITECTURE · DESIGN PHASE</text>
+<text x="1158" y="697" text-anchor="end" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">RUST-FIRST / V0.3</text>
+<rect x="42" y="157" width="267" height="101" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="42" y="157" width="5" height="101" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="60" y="189" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Desktop</text>
+<text x="60" y="215" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Tauri + React</text>
+<polyline points="175,258 175,281 600,281 600,308" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="324" y="157" width="267" height="101" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="324" y="157" width="5" height="101" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="342" y="189" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Web / mobile</text>
+<text x="342" y="215" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">PWA · responsive UI</text>
+<polyline points="457,258 457,281 600,281 600,308" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="606" y="157" width="267" height="101" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="606" y="157" width="5" height="101" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="624" y="189" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">CLI / TUI</text>
+<text x="624" y="215" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Clap · Ratatui</text>
+<polyline points="739,258 739,281 600,281 600,308" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="888" y="157" width="267" height="101" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="888" y="157" width="5" height="101" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="906" y="189" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">IDE / service</text>
+<text x="906" y="215" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Paired native connector</text>
+<polyline points="1021,258 1021,281 600,281 600,308" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,281 600,308" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="42" y="308" width="1116" height="92" rx="12" fill="#152C43" stroke="#38BDF8" stroke-width="1.4"/>
+<text x="62" y="342" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="24" font-weight="650" fill="#F1F5F9">Authenticated shared API</text>
+<text x="62" y="372" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#B1C0D4">Versioned contracts · SSE event stream · scoped identity · one policy and state model</text>
+<polyline points="600,400 600,415 224,415 224,429" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<polyline points="600,400 600,415 600,415 600,429" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<polyline points="600,400 600,415 976,415 976,429" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-indigo)"/>
+<rect x="42" y="429" width="364" height="128" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="42" y="429" width="5" height="128" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="60" y="461" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Workspaces &amp; tasks</text>
+<text x="60" y="487" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Overview and inbox</text>
+<text x="60" y="511" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Context / projects / agenda</text>
+<rect x="418" y="429" width="364" height="128" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="418" y="429" width="5" height="128" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="436" y="461" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Knowledge &amp; radar</text>
+<text x="436" y="487" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Source registry and search</text>
+<text x="436" y="511" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Monitors, signals, research</text>
+<rect x="794" y="429" width="364" height="128" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="794" y="429" width="5" height="128" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="812" y="461" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="650" fill="#F1F5F9">Agents &amp; system</text>
+<text x="812" y="487" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Run inspector and review</text>
+<text x="812" y="511" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">Models, usage and security</text>
+<rect x="42" y="588" width="1116" height="76" rx="10" fill="#132333" stroke="#A5B4FC" stroke-width="1.3"/>
+<text x="60" y="617" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#A5B4FC">Desktop layout</text>
+<text x="60" y="640" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#F1F5F9">Persistent navigation  ·  central workspace  ·  collapsible context inspector  ·  command palette</text>
+</svg>
