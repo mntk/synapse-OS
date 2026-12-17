@@ -1,1 +1,2 @@
-scripts/render_diagrams.py linguist-documentation
+*.md linguist-detectable=true
+*.svg linguist-detectable=true

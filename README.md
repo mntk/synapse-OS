@@ -43,6 +43,14 @@ The intended implementation is Rust-first, with deterministic task state and pol
 | Knowledge | Source registry, provenance, scope-aware lexical search, monitoring and reviewed memory; semantic retrieval later |
 | Trust | Deny-by-default grants, budget reservation, redacted audit events and hash-bound human approval |
 
+### Languages
+
+| Scope | Languages | Role |
+| --- | --- | --- |
+| **Planned runtime (M1+)** | **Rust**, **SQL** (SQLite / PostgreSQL) | Control plane, bounded supervisor, CLI/TUI, durable state and migrations |
+| **Planned clients (M3+)** | **TypeScript** (React + Tauri) | Desktop application, web/PWA UI and typed API client |
+| **Current repository (M0)** | **Markdown**, **SVG**, **Python** | Architecture specification, ADRs, editable visual diagrams and stdlib diagram generator |
+
 ### Full engineering blueprint
 
 [![Detailed engineering blueprint — click for the full-size SVG](assets/diagrams/engineering-blueprint.svg)](assets/diagrams/engineering-blueprint.svg)
