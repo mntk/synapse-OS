@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img"><title>Synapse OS — Personal intelligence infrastructure</title><desc>Local-first, model-agnostic control plane for AI, knowledge and workflows.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#64748b" stroke-opacity=".10"/></pattern><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#111E33"/></linearGradient>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#38BDF8"/></marker>
+<marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A5B4FC"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#34D399"/></marker>
+<marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#F472B6"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/></marker>
+<marker id="arrow-dim" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#8193AB"/></marker>
+</defs>
+<rect width="1200" height="316" rx="16" fill="url(#bg)"/><rect width="1200" height="316" rx="16" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="314" rx="15" fill="none" stroke="#334155"/>
+<rect x="46" y="45" width="115" height="115" rx="25" fill="#102639" stroke="#32526C" stroke-width="1.4"/>
+<polygon points="103.00,63.00 130.58,74.42 142.00,102.00 130.58,129.58 103.00,141.00 75.42,129.58 64.00,102.00 75.42,74.42" stroke="#6EA8D3" stroke-width="3.5" fill="none" opacity=".9"/>
+<path d="M103.0 89.13L103.0 63.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="103.0" cy="63.0" r="4.095" fill="#C5EBFD"/>
+<path d="M112.10046427387087 92.89953572612913L130.57716446627535 74.42283553372465" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="130.57716446627535" cy="74.42283553372465" r="4.095" fill="#C5EBFD"/>
+<path d="M115.87 102.0L142.0 102.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="142.0" cy="102.0" r="4.095" fill="#C5EBFD"/>
+<path d="M112.10046427387087 111.10046427387087L130.57716446627535 129.57716446627535" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="130.57716446627535" cy="129.57716446627535" r="4.095" fill="#C5EBFD"/>
+<path d="M103.0 114.87L103.0 141.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="103.0" cy="141.0" r="4.095" fill="#C5EBFD"/>
+<path d="M93.89953572612913 111.10046427387087L75.42283553372465 129.57716446627535" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="75.42283553372465" cy="129.57716446627535" r="4.095" fill="#C5EBFD"/>
+<path d="M90.13 102.0L64.0 102.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="64.0" cy="102.0" r="4.095" fill="#C5EBFD"/>
+<path d="M93.89953572612913 92.89953572612913L75.42283553372464 74.42283553372465" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="75.42283553372464" cy="74.42283553372465" r="4.095" fill="#C5EBFD"/>
+<circle cx="103" cy="102" r="14.04" fill="#10263A" stroke="#6EA8D3" stroke-width="3.5"/><circle cx="103" cy="102" r="5.85" fill="#C5EBFD"/>
+<text x="185" y="88" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="50" font-weight="750" fill="#F1F5F9">SYNAPSE</text>
+<text x="443" y="88" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="50" font-weight="750" fill="#38BDF8">OS</text>
+<text x="186" y="119" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="650" fill="#38BDF8">PERSONAL INTELLIGENCE INFRASTRUCTURE</text>
+<text x="46" y="200" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="30" font-weight="600" fill="#F1F5F9">Your intelligence. Your infrastructure.</text>
+<text x="46" y="239" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="30" font-weight="600" fill="#F1F5F9">Your data. Your decisions.</text>
+<text x="46" y="281" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="650" fill="#B1C0D4">LOCAL-FIRST  /  MODEL-AGNOSTIC  /  RUST-FIRST</text>
+<polygon points="988.00,59.00 1048.81,84.19 1074.00,145.00 1048.81,205.81 988.00,231.00 927.19,205.81 902.00,145.00 927.19,84.19" stroke="#6EA8D3" stroke-width="3.5" fill="none" opacity=".9"/>
+<path d="M988.0 116.62L988.0 59.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="988.0" cy="59.0" r="9.03" fill="#C5EBFD"/>
+<path d="M1008.0676904500742 124.93230954992578L1048.8111831820431 84.18881681795692" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="1048.8111831820431" cy="84.18881681795692" r="9.03" fill="#C5EBFD"/>
+<path d="M1016.38 145.0L1074.0 145.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="1074.0" cy="145.0" r="9.03" fill="#C5EBFD"/>
+<path d="M1008.0676904500742 165.06769045007422L1048.8111831820431 205.81118318204307" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="1048.8111831820431" cy="205.81118318204307" r="9.03" fill="#C5EBFD"/>
+<path d="M988.0 173.38L988.0 231.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="988.0" cy="231.0" r="9.03" fill="#C5EBFD"/>
+<path d="M967.9323095499258 165.06769045007422L927.1888168179569 205.8111831820431" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="927.1888168179569" cy="205.8111831820431" r="9.03" fill="#C5EBFD"/>
+<path d="M959.62 145.0L902.0 145.0" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="902.0" cy="145.0" r="9.03" fill="#C5EBFD"/>
+<path d="M967.9323095499258 124.93230954992578L927.1888168179569 84.18881681795692" fill="none" stroke="#6EA8D3" stroke-width="3.5"/>
+<circle cx="927.1888168179569" cy="84.18881681795692" r="9.03" fill="#C5EBFD"/>
+<circle cx="988" cy="145" r="30.959999999999997" fill="#10263A" stroke="#6EA8D3" stroke-width="3.5"/><circle cx="988" cy="145" r="12.9" fill="#C5EBFD"/>
+<text x="855" y="38" text-anchor="middle" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#B1C0D4">KNOWLEDGE</text>
+<text x="1120" y="38" text-anchor="middle" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#B1C0D4">AGENTS</text>
+<text x="855" y="264" text-anchor="middle" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#B1C0D4">WORKSPACES</text>
+<text x="1120" y="264" text-anchor="middle" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#B1C0D4">MODELS</text>
+<path d="M904 94L849 51" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M1072 94L1127 51" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M904 195L849 250" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M1072 195L1127 250" fill="none" stroke="#334155" stroke-width="1.8"/>
+</svg>

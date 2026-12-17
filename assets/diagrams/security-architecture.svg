@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="765" viewBox="0 0 1200 765" role="img"><title>Security &amp; trust boundaries</title><desc>Default deny, restricted execution, explicit external destinations and evidence-bound approval.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#64748b" stroke-opacity=".10"/></pattern><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1120"/><stop offset="1" stop-color="#111E33"/></linearGradient>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#38BDF8"/></marker>
+<marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#A5B4FC"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#34D399"/></marker>
+<marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#F472B6"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/></marker>
+<marker id="arrow-dim" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#8193AB"/></marker>
+</defs>
+<rect width="1200" height="765" rx="16" fill="url(#bg)"/><rect width="1200" height="765" rx="16" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="763" rx="15" fill="none" stroke="#334155"/>
+<text x="42" y="43" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#38BDF8">SYNAPSE OS</text>
+<text x="42" y="82" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="32" font-weight="740" fill="#F1F5F9">Security &amp; trust boundaries</text>
+<text x="42" y="108" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#B1C0D4">Default deny, restricted execution, explicit external destinations and evidence-bound approval.</text>
+<path d="M42 125L1158 125" fill="none" stroke="#334155" stroke-width="1"/>
+<path d="M42 720L1158 720" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="42" y="746" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">PROPOSED ARCHITECTURE · DESIGN PHASE</text>
+<text x="1158" y="746" text-anchor="end" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="600" fill="#8193AB">RUST-FIRST / V0.3</text>
+<rect x="42" y="151" width="350" height="420" rx="16" fill="#101929" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="56" y="164" width="128.2" height="27" rx="6" fill="#192638" stroke="#38BDF8" stroke-width="1"/>
+<text x="67" y="183" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">OWNER DEVICE</text>
+<rect x="408" y="151" width="384" height="420" rx="16" fill="#101929" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="422" y="164" width="205.6" height="27" rx="6" fill="#192638" stroke="#A5B4FC" stroke-width="1"/>
+<text x="433" y="183" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#A5B4FC">TRUSTED CONTROL PLANE</text>
+<rect x="808" y="151" width="350" height="420" rx="16" fill="#101929" stroke="#34D399" stroke-width="1.3" stroke-dasharray="7 6"/>
+<rect x="822" y="164" width="197.0" height="27" rx="6" fill="#192638" stroke="#34D399" stroke-width="1"/>
+<text x="833" y="183" text-anchor="start" font-family="JetBrains Mono, Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#34D399">RESTRICTED EXECUTION</text>
+<rect x="60" y="200" width="314" height="139" rx="10" fill="#151E2E" stroke="#38BDF8" stroke-width="1.3"/>
+<rect x="60" y="200" width="5" height="139" rx="2" fill="#38BDF8" stroke="#38BDF8" stroke-width="0"/>
+<text x="78" y="232" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Staged project snapshot</text>
+<text x="78" y="258" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Canonical roots + exclusions</text>
+<text x="78" y="281" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Manifest + hash review</text>
+<text x="78" y="304" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No broad folder upload</text>
+<rect x="60" y="369" width="314" height="155" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="60" y="369" width="5" height="155" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="78" y="401" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Retained local context</text>
+<text x="78" y="427" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Local-only data stays local</text>
+<text x="78" y="450" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">OS vault for credentials</text>
+<text x="78" y="473" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Device grant can be revoked</text>
+<rect x="426" y="200" width="348" height="139" rx="10" fill="#151E2E" stroke="#A5B4FC" stroke-width="1.3"/>
+<rect x="426" y="200" width="5" height="139" rx="2" fill="#A5B4FC" stroke="#A5B4FC" stroke-width="0"/>
+<text x="444" y="232" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Policy &amp; model gateway</text>
+<text x="444" y="258" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Scoped lease + owner grant</text>
+<text x="444" y="281" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Classify data destinations</text>
+<text x="444" y="304" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Pre-call reservation + audit</text>
+<rect x="426" y="369" width="348" height="155" rx="10" fill="#151E2E" stroke="#F472B6" stroke-width="1.3"/>
+<rect x="426" y="369" width="5" height="155" rx="2" fill="#F472B6" stroke="#F472B6" stroke-width="0"/>
+<text x="444" y="401" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Approval &amp; artifact store</text>
+<text x="444" y="427" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Hash + version + destination</text>
+<text x="444" y="450" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Exact owner-authorized effect</text>
+<text x="444" y="473" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Retention and export policy</text>
+<rect x="826" y="200" width="314" height="139" rx="10" fill="#151E2E" stroke="#34D399" stroke-width="1.3"/>
+<rect x="826" y="200" width="5" height="139" rx="2" fill="#34D399" stroke="#34D399" stroke-width="0"/>
+<text x="844" y="232" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Isolated task worker</text>
+<text x="844" y="258" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Writable staged workspace</text>
+<text x="844" y="281" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Tool allowlist + resource caps</text>
+<text x="844" y="304" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No host credentials or socket</text>
+<rect x="826" y="369" width="314" height="155" rx="10" fill="#151E2E" stroke="#FBBF24" stroke-width="1.3"/>
+<rect x="826" y="369" width="5" height="155" rx="2" fill="#FBBF24" stroke="#FBBF24" stroke-width="0"/>
+<text x="844" y="401" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="650" fill="#F1F5F9">Optional provider route</text>
+<text x="844" y="427" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">Gateway-mediated requests</text>
+<text x="844" y="450" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">External only if approved</text>
+<text x="844" y="473" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#B1C0D4">No silent provider fallback</text>
+<polyline points="374,270 426,270" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<polyline points="774,270 826,270" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<polyline points="982,339 982,369" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-amber)" stroke-dasharray="7 5"/>
+<polyline points="826,310 801,310 801,347 600,347 600,369" fill="none" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-pink)"/>
+<rect x="42" y="596" width="1116" height="70" rx="10" fill="#132333" stroke="#A5B4FC" stroke-width="1.3"/>
+<text x="60" y="625" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#A5B4FC">Observable events, not private reasoning</text>
+<text x="60" y="648" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#F1F5F9">Record actor, scope, destination, attempts, tool results, meter, artifact and approval state with redaction.</text>
+<text x="42" y="699" text-anchor="start" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#B1C0D4">External provider retention and training policies must be checked before activation.</text>
+</svg>
