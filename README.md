@@ -13,7 +13,23 @@
   <a href="#documentation">Documentation</a>
 </p>
 
-> **Project status — architecture and prototype stage.** This repository currently publishes the product design, engineering blueprint and implementation plan. An experimental browser-local interface exists separately; the Rust execution engine, real integrations and deployment are not implemented here. There is no installation command or released application yet.
+> **Project status — architecture + M1 runtime slice.** This repository publishes the product design, engineering blueprint, implementation plan, and an executable Rust slice of the control plane: deny-by-default capability grants, a deterministic bounded task state machine (human-approval gated), SQLx/SQLite-durable state, and a hash-chained audit log. Run it with `cargo test` / `cargo run` — see [M1 runtime slice](#m1-runtime-slice). Real model integrations and deployment are not implemented yet; there is no released application.
+
+## M1 runtime slice
+
+The first executable contract of the blueprint — deterministic task state and policy evaluated in Rust, outside any model:
+
+```bash
+cargo test                    # unit + HTTP integration tests against SQLite
+SYNAPSE_ADMIN_TOKEN=dev cargo run   # serves on 127.0.0.1:8080
+```
+
+| Endpoint | Rule enforced |
+| --- | --- |
+| `POST /v1/grants` · `GET /v1/grants` | admin-token gated; scopes are JSON, deny-by-default |
+| `POST /v1/tasks` | refused unless the actor's grant covers `required_scope` |
+| `POST /v1/tasks/{id}/transition` | finite state machine in `src/capabilities.rs`; `pending → approved` requires `approve:<workspace>` — no model can approve its own work |
+| `GET /v1/audit` · `GET /v1/audit/verify` | append-only, SHA-256 hash-chained log; verification recomputes the chain and reports the first broken link |
 
 ## Vision
 
@@ -49,7 +65,7 @@ The intended implementation is Rust-first, with deterministic task state and pol
 | --- | --- | --- |
 | **Planned runtime (M1+)** | **Rust**, **SQL** (SQLite / PostgreSQL) | Control plane, bounded supervisor, CLI/TUI, durable state and migrations |
 | **Planned clients (M3+)** | **TypeScript** (React + Tauri) | Desktop application, web/PWA UI and typed API client |
-| **Current repository (M0)** | **Markdown**, **SVG**, **Python** | Architecture specification, ADRs, editable visual diagrams and stdlib diagram generator |
+| **Current repository (M0–M1)** | **Rust**, **Markdown**, **SVG**, **Python** | Runtime slice in `src/`, architecture specification, ADRs, editable visual diagrams and stdlib diagram generator |
 
 ### Full engineering blueprint
 
@@ -113,8 +129,8 @@ External destinations, grants and cost limits must be visible before execution. 
 | Gate | Deliverable | Status |
 | --- | --- | --- |
 | M0 | Public product spec, visual architecture, initial decisions | Documentation baseline |
-| M1 | Rust domain core + CLI, deterministic fixture and policy tests | Next |
-| M2 | Durable SQLite state, leases, API and events | Planned |
+| M1 | Rust domain core + CLI, deterministic fixture and policy tests | In progress — runtime slice landed (grants, state machine, audit chain, SQLx); CLI next |
+| M2 | Durable SQLite state, leases, API and events | In progress — durable SQLite state and REST API landed with M1 |
 | M3 | API-backed GUI, projects, personal tasks and reviews | Planned |
 | M4 | Knowledge registry, search and fixture-based monitors | Planned |
 | M5 | Isolated workers, scoped gateways, local inference and cost caps | Planned |
