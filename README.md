@@ -159,6 +159,6 @@ External destinations, grants and cost limits must be visible before execution. 
 
 This is a public architecture and portfolio project. Feedback on the design, contracts and threat model is useful now; working features, verified test commands and setup instructions will be added when M1 exists. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**License:** pending maintainer selection. Public visibility does not grant an open-source license. No redistribution license is asserted until a license is explicitly adopted.
+**License:** [MIT](LICENSE).
 
 <!-- language stats: Rust runtime slice lives in src/ and tests/ -->
