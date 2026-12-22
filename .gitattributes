@@ -2,3 +2,6 @@
 *.md linguist-documentation
 *.svg linguist-documentation
 *.svg -linguist-detectable
+
+# Branding and diagram assets are vendored artifacts, excluded from language stats.
+assets/** linguist-vendored
