@@ -1,2 +1,4 @@
-*.md linguist-detectable=true
-*.svg linguist-detectable=true
+# Documentation and rendered architecture assets are not runtime source.
+*.md linguist-documentation
+*.svg linguist-documentation
+*.svg -linguist-detectable
