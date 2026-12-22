@@ -1,9 +1,9 @@
 # Synapse OS — implementation instructions
 
 ## Source of truth
-Read README.md, docs/MASTER-SPECIFICATION.md, docs/ARCHITECTURE.md, SECURITY.md and docs/ROADMAP.md first. Read the relevant ADR and inspect worktree changes. Current repository is documentation-only; do not imply a Rust application exists.
+Read README.md, docs/MASTER-SPECIFICATION.md, docs/ARCHITECTURE.md, SECURITY.md and docs/ROADMAP.md first. Read the relevant ADR and inspect worktree changes. The repository contains an executable M1 Rust runtime slice. Distinguish implemented runtime behavior and verified tests from the future architecture; do not imply a complete personal intelligence OS exists.
 
-## Next gate: M1, local deterministic vertical slice
+## M1 baseline and next implementation gate
 Build a small Cargo workspace with core and CLI only. Define typed task spec, policy, scope digest, limits, state machine, events, artifact reference and review approval. Use an isolated synthetic fixture and a deterministic mock provider/verifier. No real API, cloud deployment, background process, unrestricted shell or external calls. A fixture run must terminate at review; approval is bound to the exact candidate hash and operation, and original files remain unchanged.
 
 ## Non-negotiable invariants
